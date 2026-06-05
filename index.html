@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Hamster Hair Salon — Pricing & Packages</title>
+	<style>
+		:root{--accent:#d47;--muted:#6b6b6b;--bg:#fff8f6;font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif}
+		body{margin:0;background:var(--bg);color:#222}
+		header{background:linear-gradient(90deg,#fff 60%,rgba(212,71,103,0.06));padding:36px 20px;border-bottom:1px solid #ffe6ea}
+		.container{max-width:1100px;margin:0 auto}
+		.brand{display:flex;align-items:center;gap:14px}
+		.logo{width:56px;height:56px;border-radius:12px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+		h1{margin:0;font-size:22px}
+		p.lead{margin:8px 0 0;color:var(--muted)}
+		.grid{display:grid;grid-template-columns:1fr 360px;gap:28px;margin:28px 0}
+		.card{background:white;border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(17,17,17,0.04)}
+		.packages{display:flex;gap:14px;flex-wrap:wrap}
+		.package{flex:1 1 220px;border:1px solid #ffe6ea;border-radius:10px;padding:16px;background:linear-gradient(180deg,#fff,#fffefc)}
+		.package .title{font-weight:700;margin-bottom:6px}
+		.price{font-size:20px;color:var(--accent);font-weight:700}
+		.features{margin:10px 0 0;padding:0;list-style:none;color:var(--muted)}
+		.cta{display:flex;gap:10px;margin-top:12px}
+		.btn{padding:10px 12px;border-radius:8px;text-decoration:none;color:white;background:var(--accent);font-weight:700}
+		.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(212,71,103,0.12)}
+		.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+		.service{padding:12px;border-radius:8px;border:1px dashed #ffe6ea;background:white}
+		footer{padding:28px 20px;color:var(--muted);text-align:center}
+		@media(max-width:880px){.grid{grid-template-columns:1fr}.brand{gap:10px}.logo{width:48px;height:48px}}
+	</style>
+</head>
+<body>
+	<header>
+		<div class="container">
+			<div class="brand">
+				<div class="logo">HH</div>
+				<div>
+					<h1>Hamster Hair Salon</h1>
+					<p class="lead">Modern cuts, color, and care — pricing & packaged services</p>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<main class="container">
+		<div class="grid">
+			<section class="card">
+				<h2 style="margin-top:0">Featured Packages</h2>
+				<p class="lead">Choose a package that fits your style. Add-ons available at checkout.</p>
+
+				<div class="packages" style="margin-top:16px">
+					<div class="package">
+						<div class="title">Refresh Cut</div>
+						<div class="price">$35</div>
+						<ul class="features">
+							<li>Quick shampoo & precision cut</li>
+							<li>Style finish</li>
+							<li>5-7 days styling tips</li>
+						</ul>
+						<div class="cta"><a class="btn" href="#book">Book Now</a><a class="btn ghost" href="#details">Details</a></div>
+					</div>
+
+					<div class="package">
+						<div class="title">Color & Tone</div>
+						<div class="price">$85</div>
+						<ul class="features">
+							<li>Full color or root touch-up</li>
+							<li>Gloss & toner included</li>
+							<li>Aftercare product sample</li>
+						</ul>
+						<div class="cta"><a class="btn" href="#book">Book Now</a><a class="btn ghost" href="#details">Details</a></div>
+					</div>
+
+					<div class="package">
+						<div class="title">Deluxe Spa Package</div>
+						<div class="price">$140</div>
+						<ul class="features">
+							<li>Cut + color + deep conditioning</li>
+							<li>Scalp massage & hot towel</li>
+							<li>Complimentary beverage</li>
+						</ul>
+						<div class="cta"><a class="btn" href="#book">Book Now</a><a class="btn ghost" href="#details">Details</a></div>
+					</div>
+				</div>
+
+				<hr style="margin:20px 0;border:none;border-top:1px solid #fff1f2">
+				<h3 style="margin:0 0 8px">A la carte Services</h3>
+				<div class="services">
+					<div class="service">Blowout — $25</div>
+					<div class="service">Beard Trim — $12</div>
+					<div class="service">Balayage — $120+</div>
+					<div class="service">Keratin Treatment — $160+</div>
+					<div class="service">Kids Cut (under 12) — $20</div>
+					<div class="service">Color Correction — consult</div>
+				</div>
+			</section>
+
+			<aside class="card">
+				<h3 style="margin-top:0">Salon Info & Booking</h3>
+				<p class="lead">Open Tue–Sat • Walk-ins welcome • Appointments recommended</p>
+				<ul style="padding-left:18px;color:var(--muted)">
+					<li>Location: 123 Cozy Lane, New Town</li>
+					<li>Phone: (555) 123-4567</li>
+					<li>Email: hello@hamsterhair.example</li>
+				</ul>
+				<div style="margin-top:14px">
+					<a id="book" class="btn" href="mailto:hello@hamsterhair.example?subject=Booking%20Request">Request Appointment</a>
+					<a id="details" class="btn ghost" href="#">View Full Menu</a>
+				</div>
+				<hr style="margin:16px 0;border:none;border-top:1px solid #fff1f2">
+				<h4 style="margin:8px 0">Gift Packages</h4>
+				<p style="margin:6px 0;color:var(--muted)">Gift cards available in $25, $50, $100 — redeemable for any service.</p>
+			</aside>
+		</div>
+	</main>
+
+	<footer>
+		<div class="container">© Hamster Hair Salon — professional care with a warm touch</div>
+	</footer>
+</body>
+</html>
